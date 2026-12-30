@@ -1,5 +1,6 @@
 
 央视,#genre#
+
 CCTV1综合,http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cctv1hd265/51/20191230/index.m3u8?msisdn=f19b55fd9a3308b95b5e02712e919e29&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261231064101&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=47.92.94.193&SecurityKey=20261231064101&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h265&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=4754b3bc91c9e16e0c9c732264ca0131&sv=10004&ct=android
 CCTV2财经,http://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv2_mbd.m3u8?auth_key=1798722000-0-44dea7ccc6a42d8931525f32b4961a2a70c293fe22870ce0af18a4974b7f33b0-6907456047b11327dae398e004581dc8&yid=44dea7ccc6a42d8931525f32b4961a2a70c293fe22870ce0af18a4974b7f33b0
 CCTV2财经,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8?p=GITV&area=GD_CUCC
